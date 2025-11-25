@@ -1,0 +1,12 @@
+----------------------------------------
+        STUDENT PROFILE SYSTEM
+----------------------------------------
+Name: payal chauhan
+Roll No: 2501201050
+Course: 
+University: KR Mangalam university
+City: Gurugram
+Age: 19
+Hobby: Reading
+----------------------------------------
+Welcome to Python Programming!
